@@ -43,7 +43,7 @@ MARK = {"aqa": re.compile(r"[\[(](\d{1,2})\s*marks?[\])]", re.I),
 TOTAL = {"aqa": None,
          "ocr": re.compile(r"\[\s*Total\s*:?\s*(\d{1,3})\s*\]", re.I),
          "edexcel": re.compile(r"\(\s*Total\s*(?:for\s+question\s+\d+\s*(?:is|=)\s*)?(\d{1,3})\s*marks?\s*\)", re.I)}[LAYOUT]
-LABEL = re.compile(r"^(\d{1,2})(\s*\.)?(?:\s*\(\s*([a-z])\s*\))?(?:\s*\(\s*([ivx]+)\s*\))?(?:\s+(.*))?$")
+LABEL = re.compile((r"^(?:Question\s+)?" if getattr(_LS, "QWORD", False) else r"^") + r"(\d{1,2})(\s*\.)?(?:\s*\(\s*([a-z])\s*\))?(?:\s*\(\s*([ivx]+)\s*\))?(?:\s+(.*))?$")
 PART = re.compile(r"^\(\s*([a-z])\s*\)(?:\s*\(\s*([ivx]+)\s*\))?(?:\s+(.*))?$")
 END = re.compile(r"END OF (THE )?(QUESTIONS|QUESTION PAPER|PAPER|EXAMINATION)|TOTAL FOR PAPER|^Acknowledgement|Copyright Acknowledgements|^ADDITIONAL (ANSWER |PAGE)", re.I)
 NOISE = re.compile(r"physicsandmathstutor|^pmt$|Turn over|^©|Do not write|outside the|^box$|^the box will|^not be scanned|^for marking|^Areas outside|leave\s*blank|^\*|" + (r"^\(\d{1,2}\)$|" if LAYOUT != "edexcel" else "") + r"^WMP|^PMT|^Page \d|^\d{6,}|"
@@ -312,6 +312,48 @@ def regions(doc, q):
     return out
 
 
+FIGCAP = re.compile(r"^Figures?\s+(\d{1,2})\s*[a-z]?\b")
+FIGREF = re.compile(r"\bFigures?\s+(\d{1,2})[a-z]?(?:\s*(?:,|and|&)\s*(\d{1,2})[a-z]?)?", re.I)
+
+
+def booklet_figures(doc, qs):
+    """{figure number: [(page, y0, y1)]} from booklet pages after the last question (BOOKLET in legacy_spec).
+    A page without a caption that follows a figure page continues that figure."""
+    last = max(max(q["pages"]) for q in qs if q["pages"])
+    figs, cur = {}, None
+    for pn in range(last + 1, len(doc)):
+        page = doc[pn]
+        H = page.rect.height
+        ls = body(page, lines_of(page))
+        txt = " ".join(l["t"] for l in ls)
+        if not ls or re.search(r"BLANK PAGE|Do not return the (Resource|Source) Booklet|Resource Booklet\s*$", txt, re.I) and len(ls) < 12:
+            cur = None
+            continue
+        caps = [int(m.group(1)) for l in ls for m in [FIGCAP.match(l["t"])] if m]
+        if caps and figs and min(caps) < max(figs) and min(caps) not in (cur,):     # numbering restarts: another section's sources
+            break
+        if caps:
+            for n in dict.fromkeys(caps):
+                figs.setdefault(n, []).append((pn, H * 0.058, H * 0.945))
+            cur = caps[-1]
+        elif cur is not None:
+            figs[cur].append((pn, H * 0.058, H * 0.945))
+    return figs
+
+
+def figure_regions(q, figs):
+    text = q["stem"] + " " + " ".join(p["text"] for p in q["parts"])
+    want = []
+    for m in FIGREF.finditer(text):
+        for g in m.groups():
+            if g and int(g) in figs and int(g) not in want:
+                want.append(int(g))
+    out = []
+    for n in want:
+        out += [r for r in figs[n] if r not in out]
+    return out
+
+
 def squeeze_img(img, keep_px):
     a = np.asarray(img)
     h, w = a.shape
@@ -511,6 +553,7 @@ def main():
             bad += 1
             continue
         qnums = [q["q"] for q in qs]
+        figs = booklet_figures(doc, qs) if getattr(_LS, "BOOKLET", False) else {}
         msdoc, msl = (None, [])
         if fs.get("MS"):
             try:
@@ -524,6 +567,7 @@ def main():
         for q in qs:
             iid = f"L-{unit}-{series}-{q['q']:02d}"
             regs = regions(doc, q)
+            regs = regs + [r for r in figure_regions(q, figs) if r not in regs] if figs else regs
             subs = [{"part": p["part"], "marks": p["marks"], "text": re.sub(r"\s+", " ", p["text"]).strip()} for p in q["parts"]]
             if not subs:
                 subs = [{"part": None, "marks": q["marks"], "text": re.sub(r"\s+", " ", q["stem"]).strip()}]

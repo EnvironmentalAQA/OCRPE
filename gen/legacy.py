@@ -259,7 +259,9 @@ def build():
             picks, pts, share, hit = judge({**it, "unit": unit})
             text = re.sub(r"\s+", " ", (it["stem"] + " " + " ".join(sb["text"] for sb in it["subs"]))).strip()
             keep = bool(picks) and share >= KEEP_SHARE and not hit and it["marks"] > 0 and len(text) > 30
-            why = ("no longer on the specification" if hit else "does not match current topics closely enough" if not keep else "")
+            dropq = it["q"] in getattr(LS, "DROP_Q", {}).get(unit, ())     # e.g. a question on a pre-released issue booklet
+            keep = keep and not dropq
+            why = ("needs material that is not in the paper (a pre-released issue)" if dropq else "no longer on the specification" if hit else "does not match current topics closely enough" if not keep else "")
             subs = [dict(sb, topic=pt) for sb, pt in zip(it["subs"], pts)]
             x = {**it, "subs": subs, "topics": picks, "legacy": f"{label} · Question {it['q']}", "unit": unit, "series": s,
                  "old_series": s, "label": label, "qp": qp_url, "ms": ms_url, "ins": ins_url, "er": None, "text": text[:700],
