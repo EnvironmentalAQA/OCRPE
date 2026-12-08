@@ -42,7 +42,17 @@
      4,
      5
     ],
-    "ms_page": 4
+    "img": "L-G451-JUN14-01.png",
+    "size": [
+     794,
+     1435
+    ],
+    "ms_page": 4,
+    "ms_img": "L-G451-JUN14-01-ms.png",
+    "ms_size": [
+     1010,
+     51
+    ]
    },
    {
     "id": "L-G451-JUN14-02",
@@ -79,7 +89,17 @@
      8,
      9
     ],
-    "ms_page": 4
+    "img": "L-G451-JUN14-02.png",
+    "size": [
+     794,
+     625
+    ],
+    "ms_page": 4,
+    "ms_img": "L-G451-JUN14-02-ms.png",
+    "ms_size": [
+     1010,
+     17
+    ]
    },
    {
     "id": "L-G451-JUN14-03",
@@ -117,7 +137,17 @@
      13,
      14
     ],
-    "ms_page": 4
+    "img": "L-G451-JUN14-03.png",
+    "size": [
+     794,
+     1347
+    ],
+    "ms_page": 4,
+    "ms_img": "L-G451-JUN14-03-ms.png",
+    "ms_size": [
+     1010,
+     212
+    ]
    }
   ]
  },
@@ -165,7 +195,17 @@
      5,
      6
     ],
-    "ms_page": 5
+    "img": "L-G451-JUN15-01.png",
+    "size": [
+     794,
+     1205
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G451-JUN15-01-ms.png",
+    "ms_size": [
+     1010,
+     50
+    ]
    },
    {
     "id": "L-G451-JUN15-02",
@@ -202,7 +242,17 @@
      9,
      10
     ],
-    "ms_page": 5
+    "img": "L-G451-JUN15-02.png",
+    "size": [
+     794,
+     582
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G451-JUN15-02-ms.png",
+    "ms_size": [
+     1010,
+     34
+    ]
    },
    {
     "id": "L-G451-JUN15-03",
@@ -239,7 +289,17 @@
      13,
      14
     ],
-    "ms_page": 5
+    "img": "L-G451-JUN15-03.png",
+    "size": [
+     794,
+     759
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G451-JUN15-03-ms.png",
+    "ms_size": [
+     1010,
+     475
+    ]
    }
   ]
  },
@@ -287,7 +347,17 @@
      5,
      6
     ],
-    "ms_page": 5
+    "img": "L-G451-JUN16-01.png",
+    "size": [
+     794,
+     795
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G451-JUN16-01-ms.png",
+    "ms_size": [
+     1010,
+     50
+    ]
    },
    {
     "id": "L-G451-JUN16-02",
@@ -324,7 +394,17 @@
      9,
      10
     ],
-    "ms_page": 5
+    "img": "L-G451-JUN16-02.png",
+    "size": [
+     794,
+     858
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G451-JUN16-02-ms.png",
+    "ms_size": [
+     1010,
+     18
+    ]
    },
    {
     "id": "L-G451-JUN16-03",
@@ -361,7 +441,17 @@
      13,
      14
     ],
-    "ms_page": 5
+    "img": "L-G451-JUN16-03.png",
+    "size": [
+     794,
+     770
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G451-JUN16-03-ms.png",
+    "ms_size": [
+     1010,
+     389
+    ]
    }
   ]
  },
@@ -400,7 +490,17 @@
     "pages": [
      2
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN14-01.png",
+    "size": [
+     794,
+     423
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN14-01-ms.png",
+    "ms_size": [
+     1010,
+     68
+    ]
    },
    {
     "id": "L-G453-JUN14-02",
@@ -429,7 +529,17 @@
     "pages": [
      3
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN14-02.png",
+    "size": [
+     794,
+     324
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN14-02-ms.png",
+    "ms_size": [
+     1010,
+     18
+    ]
    },
    {
     "id": "L-G453-JUN14-03",
@@ -458,7 +568,17 @@
     "pages": [
      4
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN14-03.png",
+    "size": [
+     794,
+     363
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN14-03-ms.png",
+    "ms_size": [
+     1010,
+     34
+    ]
    },
    {
     "id": "L-G453-JUN14-04",
@@ -487,7 +607,17 @@
     "pages": [
      5
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN14-04.png",
+    "size": [
+     794,
+     634
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN14-04-ms.png",
+    "ms_size": [
+     1010,
+     35
+    ]
    },
    {
     "id": "L-G453-JUN14-05",
@@ -517,7 +647,17 @@
      6,
      8
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN14-05.png",
+    "size": [
+     794,
+     840
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN14-05-ms.png",
+    "ms_size": [
+     1010,
+     401
+    ]
    }
   ]
  },
@@ -556,7 +696,17 @@
     "pages": [
      2
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN15-01.png",
+    "size": [
+     794,
+     304
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN15-01-ms.png",
+    "ms_size": [
+     1010,
+     84
+    ]
    },
    {
     "id": "L-G453-JUN15-02",
@@ -585,7 +735,17 @@
     "pages": [
      3
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN15-02.png",
+    "size": [
+     794,
+     304
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN15-02-ms.png",
+    "ms_size": [
+     1010,
+     18
+    ]
    },
    {
     "id": "L-G453-JUN15-03",
@@ -614,7 +774,17 @@
     "pages": [
      4
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN15-03.png",
+    "size": [
+     794,
+     832
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN15-03-ms.png",
+    "ms_size": [
+     1010,
+     18
+    ]
    },
    {
     "id": "L-G453-JUN15-04",
@@ -644,7 +814,17 @@
      5,
      6
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN15-04.png",
+    "size": [
+     794,
+     1443
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN15-04-ms.png",
+    "ms_size": [
+     1010,
+     18
+    ]
    },
    {
     "id": "L-G453-JUN15-05",
@@ -674,7 +854,17 @@
      7,
      8
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN15-05.png",
+    "size": [
+     794,
+     502
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN15-05-ms.png",
+    "ms_size": [
+     1010,
+     383
+    ]
    }
   ]
  },
@@ -713,7 +903,17 @@
     "pages": [
      2
     ],
-    "ms_page": 4
+    "img": "L-G453-JUN16-01.png",
+    "size": [
+     794,
+     370
+    ],
+    "ms_page": 4,
+    "ms_img": "L-G453-JUN16-01-ms.png",
+    "ms_size": [
+     1010,
+     111
+    ]
    },
    {
     "id": "L-G453-JUN16-02",
@@ -742,7 +942,17 @@
     "pages": [
      3
     ],
-    "ms_page": 4
+    "img": "L-G453-JUN16-02.png",
+    "size": [
+     794,
+     464
+    ],
+    "ms_page": 4,
+    "ms_img": "L-G453-JUN16-02-ms.png",
+    "ms_size": [
+     1010,
+     34
+    ]
    },
    {
     "id": "L-G453-JUN16-03",
@@ -771,7 +981,17 @@
     "pages": [
      4
     ],
-    "ms_page": 4
+    "img": "L-G453-JUN16-03.png",
+    "size": [
+     794,
+     331
+    ],
+    "ms_page": 4,
+    "ms_img": "L-G453-JUN16-03-ms.png",
+    "ms_size": [
+     1010,
+     35
+    ]
    },
    {
     "id": "L-G453-JUN16-04",
@@ -800,7 +1020,17 @@
     "pages": [
      5
     ],
-    "ms_page": 4
+    "img": "L-G453-JUN16-04.png",
+    "size": [
+     794,
+     1047
+    ],
+    "ms_page": 4,
+    "ms_img": "L-G453-JUN16-04-ms.png",
+    "ms_size": [
+     1010,
+     51
+    ]
    },
    {
     "id": "L-G453-JUN16-05",
@@ -829,7 +1059,17 @@
     "pages": [
      6
     ],
-    "ms_page": 4
+    "img": "L-G453-JUN16-05.png",
+    "size": [
+     794,
+     351
+    ],
+    "ms_page": 4,
+    "ms_img": "L-G453-JUN16-05-ms.png",
+    "ms_size": [
+     1010,
+     297
+    ]
    }
   ]
  },
@@ -868,7 +1108,17 @@
     "pages": [
      2
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN17-01.png",
+    "size": [
+     794,
+     254
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN17-01-ms.png",
+    "ms_size": [
+     1010,
+     50
+    ]
    },
    {
     "id": "L-G453-JUN17-02",
@@ -897,7 +1147,17 @@
     "pages": [
      3
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN17-02.png",
+    "size": [
+     794,
+     370
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN17-02-ms.png",
+    "ms_size": [
+     1010,
+     34
+    ]
    },
    {
     "id": "L-G453-JUN17-03",
@@ -926,7 +1186,17 @@
     "pages": [
      4
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN17-03.png",
+    "size": [
+     794,
+     446
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN17-03-ms.png",
+    "ms_size": [
+     1010,
+     50
+    ]
    },
    {
     "id": "L-G453-JUN17-04",
@@ -955,7 +1225,17 @@
     "pages": [
      5
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN17-04.png",
+    "size": [
+     794,
+     485
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN17-04-ms.png",
+    "ms_size": [
+     1010,
+     34
+    ]
    },
    {
     "id": "L-G453-JUN17-05",
@@ -984,7 +1264,17 @@
     "pages": [
      6
     ],
-    "ms_page": 5
+    "img": "L-G453-JUN17-05.png",
+    "size": [
+     794,
+     487
+    ],
+    "ms_page": 5,
+    "ms_img": "L-G453-JUN17-05-ms.png",
+    "ms_size": [
+     1010,
+     387
+    ]
    }
   ]
  }
