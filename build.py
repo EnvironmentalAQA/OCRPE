@@ -159,7 +159,7 @@ def paper_of(code):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-pdf", action="store_true")
-    ap.add_argument("--mocks", type=int, default=4)
+    ap.add_argument("--mocks", type=int, default=8)
     args = ap.parse_args()
 
     qs, ms, notes, eqs = load_bank()
