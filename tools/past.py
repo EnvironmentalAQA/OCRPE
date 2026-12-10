@@ -19,7 +19,7 @@ OUT_JSON = os.path.join(ROOT, "data", "past.json")
 IMG = os.path.join(ROOT, "past", "img")
 PDFDATA = os.path.join(ROOT, "past", "pdfdata")
 TOTALS = {"01": 90, "02": 60, "03": 60}
-SERIES_ORDER = ["SAM", "NOV21", "JUN22", "JUN23", "JUN24", "JUN25"]
+SERIES_ORDER = ["SAM", "JUN18", "JUN19", "NOV21", "JUN22", "JUN23", "JUN24", "JUN25"]
 X0, X1 = 40, 556          # content column
 
 
@@ -476,7 +476,7 @@ def main():
         if "MS" in fs:
             msl, msn = parse_ms(os.path.join(SRC, fs["MS"]))
             keys = {}
-            msl = [m for m in msl if m[2] not in keys]
+            msl = [m for m in msl if m[2] not in keys and m[2] <= max(qnums)]   # numbered points of the last levels question
         ms_q = sorted({m[2] for m in msl} | set(keys))
         print(f"{flag} H555/{paper} {series:5s} questions={len(qnums):2d} parts={len(parts):3d} marks={total:3d}/{TOTALS[paper]}  "
               f"ms_parts={len(msl)} ms_questions={len(ms_q)}{'' if ms_q == qnums else '  MS MISMATCH ' + str(ms_q)}")

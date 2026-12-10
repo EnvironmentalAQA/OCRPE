@@ -54,9 +54,28 @@ def manifest(html):
     return final
 
 
+# Older series that OCR no longer lists on the assessment page (kept on OCR's own server where it still has them,
+# otherwise public mirrors).  JUN19 Paper 3 is left out: no public copy of its mark scheme was found.
+EPP = "https://www.exampaperspractice.co.uk/wp-content/uploads/2021/07/"
+REV = "https://revisely.com/documents/papers/alevel/physical-education/ocr/"
+OLDER = [
+    ("OCR-H555-01-QP-JUN18.pdf", EPP + "536033-question-paper-physiological-factors-affecting-performance.pdf"),
+    ("OCR-H555-01-MS-JUN18.pdf", EPP + "536057-mark-scheme-physiological-factors-affecting-performance.pdf"),
+    ("OCR-H555-02-QP-JUN18.pdf", EPP + "536034-question-paper-psychological-factors-affecting-performance.pdf"),
+    ("OCR-H555-02-MS-JUN18.pdf", EPP + "536091-mark-scheme-psychological-factors-affecting-performance.pdf"),
+    ("OCR-H555-03-QP-JUN18.pdf", EPP + "536035-question-paper-socio-cultural-issues-in-physical-activity-and-sport.pdf"),
+    ("OCR-H555-03-MS-JUN18.pdf", BASE + "/Images/515814-h555-03-markscheme.pdf"),
+    ("OCR-H555-01-QP-JUN19.pdf", REV + "70037-a-level-paper-1-qp.pdf"),
+    ("OCR-H555-01-MS-JUN19.pdf", REV + "44418-a-level-paper-1-ms.pdf"),
+    ("OCR-H555-02-QP-JUN19.pdf", REV + "96908-a-level-paper-2-qp.pdf"),
+    ("OCR-H555-02-MS-JUN19.pdf", REV + "38079-a-level-paper-2-ms.pdf"),
+]
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     rows = manifest(get(PAGE).decode("utf-8", "replace"))
+    rows += [{"name": n, "url": u} for n, u in OLDER]
     rows.append({"name": "OCR-H555-SPEC.pdf", "url": SPEC})
     for r in rows:
         path = os.path.join(OUT, r["name"])

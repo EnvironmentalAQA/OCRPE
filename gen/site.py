@@ -12,7 +12,7 @@ DG = {1: "grade E–D", 2: "grade C", 3: "grade B", 4: "grade A", 5: "grade A*"}
 LOGO = ('<svg viewBox="0 0 32 32" fill="none" stroke="#7fd1ff" stroke-width="1.8"><ellipse cx="16" cy="16" rx="13" ry="5"/>'
         '<ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(120 16 16)"/>'
         '<circle cx="16" cy="16" r="2.4" fill="#fff" stroke="none"/></svg>')
-SERIES_ORDER = ["JUN25", "JUN24", "JUN23", "JUN22", "NOV21", "SAM"]
+SERIES_ORDER = ["JUN25", "JUN24", "JUN23", "JUN22", "NOV21", "JUN19", "JUN18", "SAM"]
 PAPER_NAME = {"01": "H555/01 Physiological factors", "02": "H555/02 Psychological factors", "03": "H555/03 Socio-cultural issues"}
 KATEX = ('<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">'
          '<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>'

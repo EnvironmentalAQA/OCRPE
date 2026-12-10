@@ -382,6 +382,783 @@
  },
  {
   "paper": "01",
+  "series": "JUN18",
+  "label": "June 2018",
+  "qp": "OCR-H555-01-QP-JUN18.pdf",
+  "ms": "OCR-H555-01-MS-JUN18.pdf",
+  "er": null,
+  "total": 90,
+  "items": [
+   {
+    "id": "01-JUN18-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Define what is meant by ‘acclimatisation to high altitude’ and state one sporting activity in which performers would benefit from it. ."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN18-01.png",
+    "size": [
+     774,
+     175
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN18-01-ms.png",
+    "ms_size": [
+     703,
+     22
+    ]
+   },
+   {
+    "id": "01-JUN18-02",
+    "q": 2,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain why ATP plays a major role in the performance of a smash in badminton. ."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN18-02.png",
+    "size": [
+     774,
+     156
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN18-02-ms.png",
+    "ms_size": [
+     703,
+     112
+    ]
+   },
+   {
+    "id": "01-JUN18-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify two types of spin and the effect of each on a table tennis ball in flight. ."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN18-03.png",
+    "size": [
+     774,
+     156
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN18-03-ms.png",
+    "ms_size": [
+     703,
+     85
+    ]
+   },
+   {
+    "id": "01-JUN18-04",
+    "q": 4,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Compare explosive strength and strength endurance. ."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN18-04.png",
+    "size": [
+     774,
+     156
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN18-04-ms.png",
+    "ms_size": [
+     703,
+     281
+    ]
+   },
+   {
+    "id": "01-JUN18-05",
+    "q": 5,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Describe how limb kinematics can be used to enhance performance in sport. . Section B Answer all the questions."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "01-JUN18-05.png",
+    "size": [
+     774,
+     301
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN18-05-ms.png",
+    "ms_size": [
+     703,
+     187
+    ]
+   },
+   {
+    "id": "01-JUN18-06",
+    "q": 6,
+    "marks": 20,
+    "essay": false,
+    "stem": "Fig. 1 shows a netballer preparing to shoot. Fig. 1",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Complete the table below to analyse the position of the right wrist. Joint type Articulating Plane of Movement Agonist Antagonist bones movement"
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Explain what the energy continuum is and justify the position of one sporting activity on the energy continuum. ."
+     },
+     {
+      "part": "c",
+      "marks": 5,
+      "text": "At the start of an endurance cycling event a cyclist will experience a redistribution of cardiac output. Explain how and why the vascular shunt mechanism redistributes blood in a cyclist as they begin cycling at the start of the event. ."
+     },
+     {
+      "part": "d(i)",
+      "marks": 3,
+      "text": "Describe the mechanics of breathing which cause inspiration at rest. ."
+     },
+     {
+      "part": "d(ii)",
+      "marks": 2,
+      "text": "Explain why a trained athlete will have a lower minute ventilation at rest than an untrained individual, despite having identical tidal volumes. ."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "01-JUN18-06.png",
+    "size": [
+     774,
+     1963
+    ],
+    "ms_page": 5,
+    "ms_img": "01-JUN18-06-ms.png",
+    "ms_size": [
+     703,
+     1033
+    ]
+   },
+   {
+    "id": "01-JUN18-07",
+    "q": 7,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Blood doping is an illegal physiological aid used by some athletes to enhance performance. Outline how blood doping is carried out, and give one physiological benefit and one risk involved. ."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "A dislocated shoulder in rugby is an example of an acute sporting injury."
+     },
+     {
+      "part": "b(i)",
+      "marks": 2,
+      "text": "Compare acute and chronic injuries. ."
+     },
+     {
+      "part": "b(ii)",
+      "marks": 1,
+      "text": "Apart from dislocation, give a sporting example of an acute injury and a chronic injury. ."
+     },
+     {
+      "part": "b(iii)",
+      "marks": 3,
+      "text": "Outline the correct medical treatment a sports coach should apply to a dislocation injury. ."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Fig. 2 shows a gymnast performing the splits. Fig. 2"
+     },
+     {
+      "part": "c(i)",
+      "marks": 3,
+      "text": "Describe the factors affecting flexibility that enable the gymnast to perform the splits. ."
+     },
+     {
+      "part": "c(ii)",
+      "marks": 2,
+      "text": "Describe two adaptations from training that have enhanced this gymnast’s flexibility by increasing the range of motion at the hip joint. ."
+     },
+     {
+      "part": "d",
+      "marks": 6,
+      "text": "Describe a high intensity interval training (HIIT) session to improve aerobic capacity, and give two reasons why HIIT is considered more effective than continuous training. ."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7
+    ],
+    "img": "01-JUN18-07.png",
+    "size": [
+     774,
+     2377
+    ],
+    "ms_page": 7,
+    "ms_img": "01-JUN18-07-ms.png",
+    "ms_size": [
+     703,
+     1285
+    ]
+   },
+   {
+    "id": "01-JUN18-08",
+    "q": 8,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Define Newton’s third law of motion and apply it to a sporting example of your choice. ."
+     },
+     {
+      "part": "b(i)",
+      "marks": 4,
+      "text": "Using practical examples, explain how the elbow joint can act as a fulcrum for two different lever systems. ."
+     },
+     {
+      "part": "b(ii)",
+      "marks": 2,
+      "text": "Calculate the moment of inertia during a biceps curl, given a total mass of 10 kg at a perpendicular distance (r) of 0.5 metres from the weight to the fulcrum. Show your workings. ."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Fig. 3 shows a graph of the relationship between moment of inertia, angular velocity and angular momentum during the performance of a tucked somersault. angular momentum moment of inertia angular velocity time A B Fig. 3"
+     },
+     {
+      "part": "c(i)",
+      "marks": 3,
+      "text": "Explain the shape of the graph, with reference to the tucked somersault, from A to B. . ."
+     },
+     {
+      "part": "c(ii)",
+      "marks": 3,
+      "text": "Explain, using the angular analogue of Newton’s first law of motion, the concept of conservation of angular momentum. ."
+     },
+     {
+      "part": "d(i)",
+      "marks": 2,
+      "text": "Sketch a free body diagram in the box below, showing the horizontal and vertical forces acting on a football in flight."
+     },
+     {
+      "part": "d(ii)",
+      "marks": 3,
+      "text": "Sketch a diagram in the box below to show how you would represent the resultant force acting on the football in flight. Section C"
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "01-JUN18-08.png",
+    "size": [
+     774,
+     2811
+    ],
+    "ms_page": 9,
+    "ms_img": "01-JUN18-08-ms.png",
+    "ms_size": [
+     703,
+     1974
+    ]
+   },
+   {
+    "id": "01-JUN18-09",
+    "q": 9,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "A team game such as basketball provides opportunities for recovery from high intensity work both during and after the match. Outline the recovery processes that occur in the first three minutes after exercise and, using a team game of your choice, evaluate the strategies that a player or coach can use to maximise recovery. Evaluate nutritional ergogenic aids that help the recovery process.\b . . ADDITIONAL ANSWER SPACE If additional space is required, you should use the following lined page(s). The question number(s) must be clearly shown in the margin(s). \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� Oxford Cambridge and RSA Copyright Information OCR is committed to seeking permission to reproduce all third-party content that it uses in its assessment materials. OCR has attempted to identify and contact all copyright holders whose work is used in this paper. To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced in the OCR Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download from our public website (www.ocr.org.uk) after the live examination series. If OCR has unwittingly failed to correctly acknowledge or clear any third-party content in this assessment material, OCR will be happy to correct its mistake at the earliest possible opportunity. For queries or further information please contact the Copyright Team, First Floor, 9 Hills Road, Cambridge CB2 1GE. OCR is part of the Cambridge Assessment Group; Cambridge Assessment is the brand name of University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department of the University of Cambridge."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "01-JUN18-09.png",
+    "size": [
+     774,
+     6405
+    ],
+    "ms_page": 12,
+    "ms_img": "01-JUN18-09-ms.png",
+    "ms_size": [
+     703,
+     1712
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "01",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "OCR-H555-01-QP-JUN19.pdf",
+  "ms": "OCR-H555-01-MS-JUN19.pdf",
+  "er": null,
+  "total": 90,
+  "items": [
+   {
+    "id": "01-JUN19-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify two effects which exercise in the heat can have on the cardiovascular system."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN19-01.png",
+    "size": [
+     774,
+     194
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN19-01-ms.png",
+    "ms_size": [
+     703,
+     22
+    ]
+   },
+   {
+    "id": "01-JUN19-02",
+    "q": 2,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Flexibility can be evaluated using the sit and reach test or by using a goniometer. Make two comparisons between these methods of evaluating flexibility."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN19-02.png",
+    "size": [
+     774,
+     213
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN19-02-ms.png",
+    "ms_size": [
+     703,
+     319
+    ]
+   },
+   {
+    "id": "01-JUN19-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify the predominant energy system used in an elite level performance for the following activities: 100 m freestyle swim completed in 50 seconds . Gymnastics vault"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN19-03.png",
+    "size": [
+     774,
+     157
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN19-03-ms.png",
+    "ms_size": [
+     703,
+     18
+    ]
+   },
+   {
+    "id": "01-JUN19-04",
+    "q": 4,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Give a sporting example for the following classes of lever: Second class Third class"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "01-JUN19-04.png",
+    "size": [
+     774,
+     138
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN19-04-ms.png",
+    "ms_size": [
+     703,
+     60
+    ]
+   },
+   {
+    "id": "01-JUN19-05",
+    "q": 5,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify a technology that is used in performance analysis to: improve streamlining of an object evaluate human movement in three dimensions Answer all the questions."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "01-JUN19-05.png",
+    "size": [
+     774,
+     244
+    ],
+    "ms_page": 4,
+    "ms_img": "01-JUN19-05-ms.png",
+    "ms_size": [
+     703,
+     227
+    ]
+   },
+   {
+    "id": "01-JUN19-06",
+    "q": 6,
+    "marks": 20,
+    "essay": false,
+    "stem": "Fig. 6.1 shows a motor unit. Axon of motor neuron Skeletal muscle fibres Muscle fibre nucleus Neuromuscular junctions Fig. 6.1",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Explain how a motor unit is stimulated to cause muscular contraction."
+     },
+     {
+      "part": "b",
+      "marks": 5,
+      "text": "Fig. 6.2 shows a performer doing a calf raise. Fig. 6.2 Complete the table below to analyse the movements at the knee and ankle during the upward phase of the lift. Joint Joint type Movement Agonist Type of produced contraction Knee Hinge A: …………………. Rectus femoris B: ……………… Ankle C: ………………. D: …………………. E: ………………….. Concentric"
+     },
+     {
+      "part": "c(i)",
+      "marks": 5,
+      "text": "Describe the predominant energy system which resynthesises ATP while performing the long jump in athletics."
+     },
+     {
+      "part": "c(ii)",
+      "marks": 3,
+      "text": "Evaluate the effectiveness of this system to resynthesise ATP."
+     },
+     {
+      "part": "d",
+      "marks": 4,
+      "text": "Explain why a knowledge of Excess Post exercise Oxygen Consumption (EPOC) is beneficial to an 800 metre runner when planning a training session."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5
+    ],
+    "img": "01-JUN19-06.png",
+    "size": [
+     774,
+     2686
+    ],
+    "ms_page": 5,
+    "ms_img": "01-JUN19-06-ms.png",
+    "ms_size": [
+     703,
+     1009
+    ]
+   },
+   {
+    "id": "01-JUN19-07",
+    "q": 7,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 4,
+      "text": "Outline the physiological implications of a warm up that would be beneficial to a games player before a match."
+     },
+     {
+      "part": "a(ii)",
+      "marks": 4,
+      "text": "Critically evaluate the use of cooling aids as a means of performance enhancement."
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Define static and dynamic flexibility. Use practical examples to show how each type of flexibility can be beneficial to performance. Static flexibility: Example: Dynamic flexibility: . Example: \b"
+     },
+     {
+      "part": "c",
+      "marks": 5,
+      "text": "Explain the use of PRICE to manage a hamstring strain in a triple jumper."
+     },
+     {
+      "part": "d",
+      "marks": 3,
+      "text": "Explain how the following adaptations from training help to delay the onset of blood lactate accumulation (OBLA). \b"
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "01-JUN19-07.png",
+    "size": [
+     774,
+     2005
+    ],
+    "ms_page": 6,
+    "ms_img": "01-JUN19-07-ms.png",
+    "ms_size": [
+     703,
+     1213
+    ]
+   },
+   {
+    "id": "01-JUN19-08",
+    "q": 8,
+    "marks": 20,
+    "essay": false,
+    "stem": "Fig. 8 shows a distance/time graph of the motion of a 100 metre sprinter. Fig. 8",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 3,
+      "text": "Describe the changes in speed of the sprinter between the following points: \b"
+     },
+     {
+      "part": "a(ii)",
+      "marks": 4,
+      "text": "Sketch a velocity/time graph to show the motion of the sprinter from the time that the gun is fired until after crossing the finish line on the axes below. Velocity (m/s) Time (seconds) \b"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "A gymnast performs a handstand as part of their routine. Identify the vertical forces acting on the gymnast and explain their relationship during the handstand."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "A trampolinist performs a front somersault by creating angular motion."
+     },
+     {
+      "part": "c(i)",
+      "marks": 2,
+      "text": "Define angular motion and explain how it is generated to produce a somersault."
+     },
+     {
+      "part": "c(ii)",
+      "marks": 2,
+      "text": "Describe the factors that affect the size of moment of inertia of the trampolinist during the front somersault."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "In the shot put event the shot becomes a projectile when it is thrown into the air."
+     },
+     {
+      "part": "d(i)",
+      "marks": 3,
+      "text": "Explain three factors that affect the horizontal distance travelled by the shot in flight."
+     },
+     {
+      "part": "d(ii)",
+      "marks": 3,
+      "text": "Explain the shape of the flight path of the shot."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "01-JUN19-08.png",
+    "size": [
+     774,
+     2584
+    ],
+    "ms_page": 9,
+    "ms_img": "01-JUN19-08-ms.png",
+    "ms_size": [
+     703,
+     818
+    ]
+   },
+   {
+    "id": "01-JUN19-09",
+    "q": 9,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "C",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Elite runners must consume a very large volume of oxygen for aerobic respiration during a race. Explain, using your knowledge of mechanics of breathing, how large volumes of air are inspired and expired during exercise. Ankle injuries are common in elite runners. Identify common ankle injuries. Describe the use of contrast therapy and anti-inflammatory drugs to treat these injuries, and evaluate the effectiveness of these treatments.\b . . ADDITIONAL ANSWER SPACE If additional space is required, you should use the following lined page(s). The question number(s) must be clearly shown in the margin(s). \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� BLANK PAGE PLEASE DO NOT WRITE ON THIS PAGE PLEASE DO NOT WRITE ON THIS PAGE Oxford Cambridge and RSA Copyright Information OCR is committed to seeking permission to reproduce all third-party content that it uses in its assessment materials. OCR has attempted to identify and contact all copyright holders whose work is used in this paper. To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced in the OCR Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download from our public website (www.ocr.org.uk) after the live examination series. If OCR has unwittingly failed to correctly acknowledge or clear any third-party content in this assessment material, OCR will be happy to correct its mistake at the earliest possible opportunity. For queries or further information please contact The OCR Copyright Team, The Triangle Building, Shaftesbury Road, Cambridge CB2 8EA. OCR is part of the Cambridge Assessment Group; Cambridge Assessment is the brand name of University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department of the University of Cambridge."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14
+    ],
+    "img": "01-JUN19-09.png",
+    "size": [
+     774,
+     3168
+    ],
+    "ms_page": 11,
+    "ms_img": "01-JUN19-09-ms.png",
+    "ms_size": [
+     703,
+     2457
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "01",
   "series": "NOV21",
   "label": "November 2021",
   "qp": "OCR-H555-01-QP-NOV21.pdf",
@@ -2677,6 +3454,668 @@
  },
  {
   "paper": "02",
+  "series": "JUN18",
+  "label": "June 2018",
+  "qp": "OCR-H555-02-QP-JUN18.pdf",
+  "ms": "OCR-H555-02-MS-JUN18.pdf",
+  "er": null,
+  "total": 60,
+  "items": [
+   {
+    "id": "02-JUN18-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Using sporting examples, explain both visual and verbal guidance. \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b�����������������������������������������������������������������������������������������������������������������������������������������������������"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN18-01.png",
+    "size": [
+     774,
+     192
+    ],
+    "ms_page": 4,
+    "ms_img": "02-JUN18-01-ms.png",
+    "ms_size": [
+     703,
+     22
+    ]
+   },
+   {
+    "id": "02-JUN18-02",
+    "q": 2,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Define the terms ‘learned helplessness’ and ‘mastery orientation’. Learned helplessness \b���������������������������������������������������������������������������������������������������������������������� \b���������������������������������������������������������������������������������������������������������������������������������������������������������� Mastery orientation \b�������������������������������������������������������������������������������������������������������������������������� \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN18-02.png",
+    "size": [
+     774,
+     213
+    ],
+    "ms_page": 4,
+    "ms_img": "02-JUN18-02-ms.png",
+    "ms_size": [
+     703,
+     654
+    ]
+   },
+   {
+    "id": "02-JUN18-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify two characteristics of effective leadership in sport. \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b�����������������������������������������������������������������������������������������������������������������������������������������������������"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN18-03.png",
+    "size": [
+     774,
+     117
+    ],
+    "ms_page": 5,
+    "ms_img": "02-JUN18-03-ms.png",
+    "ms_size": [
+     703,
+     22
+    ]
+   },
+   {
+    "id": "02-JUN18-04",
+    "q": 4,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Other than imagery, identify two other cognitive stress management techniques used by sports performers. \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b�����������������������������������������������������������������������������������������������������������������������������������������������������"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN18-04.png",
+    "size": [
+     774,
+     136
+    ],
+    "ms_page": 5,
+    "ms_img": "02-JUN18-04-ms.png",
+    "ms_size": [
+     703,
+     496
+    ]
+   },
+   {
+    "id": "02-JUN18-05",
+    "q": 5,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Using practical examples from sport, explain the two types of reinforcement that may be used during operant conditioning when learning motor skills. \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������� Section B Answer all the questions."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "02-JUN18-05.png",
+    "size": [
+     774,
+     380
+    ],
+    "ms_page": 6,
+    "ms_img": "02-JUN18-05-ms.png",
+    "ms_size": [
+     703,
+     533
+    ]
+   },
+   {
+    "id": "02-JUN18-06",
+    "q": 6,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "A dive in a swimming race could be classed as a closed skill. Which one of the following terms could also be used when classifying this skill? Put a tick ( 3 ) in the box next to the correct answer. A. Fine B. Gross C. Continuous D. Self-paced \b"
+     },
+     {
+      "part": "a(ii)",
+      "marks": 1,
+      "text": "Give one reason for your answer given above. \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "a(iii)",
+      "marks": 2,
+      "text": "Front crawl in swimming can be classified as an open skill or a closed skill. Explain when front crawl could be classified as an open skill. \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "b(i)",
+      "marks": 2,
+      "text": "Define positive transfer and negative transfer when learning motor skills. Positive transfer: \b��������������������������������������������������������������������������������������������������������������� \b������������������������������������������������������������������������������������������������������������������������������������������� Negative transfer: \b�������������������������������������������������������������������������������������������������������������� \b������������������������������������������������������������������������������������������������������������������������������������������� \b"
+     },
+     {
+      "part": "b(ii)",
+      "marks": 1,
+      "text": "What makes negative transfer most likely to occur in sport? \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "b(iii)",
+      "marks": 1,
+      "text": "Give one way in which a coach in sport can minimise negative transfer occurring. \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "c(i)",
+      "marks": 2,
+      "text": "Bandura’s model identifies four processes involved in the copying of behaviour. Two of these are ‘retention’ and ‘motor reproduction’. Explain these terms. \b������������������������������������������������������������������������������������������������������������������������������������������� \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "c(ii)",
+      "marks": 4,
+      "text": "Discuss factors that affect successful modelling in physical activity and sport. \b������������������������������������������������������������������������������������������������������������������������������������������� \b���������������������������������������������������������������������������������������������������������������������������� ��������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "d(i)",
+      "marks": 2,
+      "text": "Outline two key aspects of the Atkinson and Shiffrin multi-store memory model. \b������������������������������������������������������������������������������������������������������������������������������������������� \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "d(ii)",
+      "marks": 4,
+      "text": "Evaluate this multi-store approach to memory. \b������������������������������������������������������������������������������������������������������������������������������������������� \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5
+    ],
+    "img": "02-JUN18-06.png",
+    "size": [
+     774,
+     2626
+    ],
+    "ms_page": 7,
+    "ms_img": "02-JUN18-06-ms.png",
+    "ms_size": [
+     703,
+     2948
+    ]
+   },
+   {
+    "id": "02-JUN18-07",
+    "q": 7,
+    "marks": 20,
+    "essay": false,
+    "stem": "Chelladurai’s multi-dimensional model of sports leadership, shown in Fig. 7 below, identifies different factors that affect leader behaviour. Antecedents Leader behaviour Consequences Situational Required characteristics behaviour Performance Leader Actual and characteristics behaviour satisfaction Member Preferred characteristics behaviour Fig. 7",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Using examples from physical activity and sport, explain how effective leadership can be achieved according to the model. \b��������������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Coaches aim to develop positive attitudes towards sport and physical activity."
+     },
+     {
+      "part": "b(i)",
+      "marks": 2,
+      "text": "Explain the term ‘cognitive dissonance’ in relation to changing an attitude in sport. \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "b(ii)",
+      "marks": 3,
+      "text": "Persuasive communication is a method of changing an individual’s attitude. Using practical examples from sport, explain three factors which influence the effectiveness of persuasive communication in changing attitudes. \b������������������������������������������������������������������������������������������������������������������������������������������� \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "Evaluate the instinct theory of aggression. \b��������������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "d(i)",
+      "marks": 1,
+      "text": "Define ‘sports confidence’. \b������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "d(ii)",
+      "marks": 4,
+      "text": "Analyse the impact of sports confidence on participation and performance in physical activity and sport. \b������������������������������������������������������������������������������������������������������������������������������������������� \b�������������������������������������������������������������������������������������������������������������������������������������� Section C"
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "02-JUN18-07.png",
+    "size": [
+     774,
+     3080
+    ],
+    "ms_page": 12,
+    "ms_img": "02-JUN18-07-ms.png",
+    "ms_size": [
+     703,
+     3484
+    ]
+   },
+   {
+    "id": "02-JUN18-08",
+    "q": 8,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Arousal has a significant effect on performance in sport. Evaluate the following theories of arousal: • Drive theory • Inverted U theory • Catastrophe theory. Using practical examples from physical activity and sport, discuss how different types of skills may require different levels of arousal for optimum performance. \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b��������������������������������������������������������������������������������������������������������������������������������������������������� ADDITIONAL ANSWER SPACE If additional space is required, you should use the following lined page(s). The question number(s) must be clearly shown in the margin(s). \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� Oxford Cambridge and RSA Copyright Information OCR is committed to seeking permission to reproduce all third-party content that it uses in its assessment materials. OCR has attempted to identify and contact all copyright holders whose work is used in this paper. To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced in the OCR Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download from our public website (www.ocr.org.uk) after the live examination series. If OCR has unwittingly failed to correctly acknowledge or clear any third-party content in this assessment material, OCR will be happy to correct its mistake at the earliest possible opportunity. For queries or further information please contact the Copyright Team, First Floor, 9 Hills Road, Cambridge CB2 1GE. OCR is part of the Cambridge Assessment Group; Cambridge Assessment is the brand name of University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department of the University of Cambridge."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12
+    ],
+    "img": "02-JUN18-08.png",
+    "size": [
+     774,
+     3175
+    ],
+    "ms_page": 18,
+    "ms_img": "02-JUN18-08-ms.png",
+    "ms_size": [
+     703,
+     2257
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "02",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "OCR-H555-02-QP-JUN19.pdf",
+  "ms": "OCR-H555-02-MS-JUN19.pdf",
+  "er": null,
+  "total": 60,
+  "items": [
+   {
+    "id": "02-JUN19-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Define ‘fixed practice’ and give an example of a skill for which it would be suitable. \b����������������������������������������������������������������������������������������������������������������������������������������������������������"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN19-01.png",
+    "size": [
+     774,
+     194
+    ],
+    "ms_page": 4,
+    "ms_img": "02-JUN19-01-ms.png",
+    "ms_size": [
+     703,
+     22
+    ]
+   },
+   {
+    "id": "02-JUN19-02",
+    "q": 2,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "In relation to Weiner’s model of attribution explain the term ‘locus of control’."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN19-02.png",
+    "size": [
+     774,
+     270
+    ],
+    "ms_page": 4,
+    "ms_img": "02-JUN19-02-ms.png",
+    "ms_size": [
+     703,
+     424
+    ]
+   },
+   {
+    "id": "02-JUN19-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Using practical examples give two ways in which a sports coach could optimise positive transfer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN19-03.png",
+    "size": [
+     774,
+     194
+    ],
+    "ms_page": 5,
+    "ms_img": "02-JUN19-03-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "02-JUN19-04",
+    "q": 4,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Define what is meant by a ‘complex skill’. Give a practical example of a complex skill in sport."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "02-JUN19-04.png",
+    "size": [
+     774,
+     194
+    ],
+    "ms_page": 5,
+    "ms_img": "02-JUN19-04-ms.png",
+    "ms_size": [
+     703,
+     649
+    ]
+   },
+   {
+    "id": "02-JUN19-05",
+    "q": 5,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Define the terms intrinsic and extrinsic motivation. Intrinsic motivation: \b������������������������������������������������������������������������������������������������������������������������� � Extrinsic motivation: \b������������������������������������������������������������������������������������������������������������������������� \b Section B Answer all the questions."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "02-JUN19-05.png",
+    "size": [
+     774,
+     396
+    ],
+    "ms_page": 6,
+    "ms_img": "02-JUN19-05-ms.png",
+    "ms_size": [
+     703,
+     219
+    ]
+   },
+   {
+    "id": "02-JUN19-06",
+    "q": 6,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Selective attention is one aspect of the short-term sensory store."
+     },
+     {
+      "part": "a(i)",
+      "marks": 2,
+      "text": "Identify the capacity and duration of the short-term sensory store. \b�������������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "a(ii)",
+      "marks": 1,
+      "text": "Explain the term ‘selective attention’."
+     },
+     {
+      "part": "a(iii)",
+      "marks": 1,
+      "text": "Provide a sporting example of a performer using selective attention."
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Apply your knowledge of the stages of learning to complete the passage below using appropriate words from those provided in the table. Each word chosen can only be used once: erratic returns imagery errors negative fluent deliberate inconsistent automatic extrinsic reactions intrinsic The movements of a badminton player in the autonomous stage of learning will be In the autonomous stage of learning, the badminton player will rely more on In the associative stage of learning, the player still relates what they are doing back to \b"
+     },
+     {
+      "part": "c",
+      "marks": 6,
+      "text": "Evaluate the use of verbal guidance and visual guidance in the learning of movement skills. \b���������������������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "d(i)",
+      "marks": 2,
+      "text": "Using a sporting example, describe how a coach would teach a performer according to the cognitive theory of learning. \b�������������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "d(ii)",
+      "marks": 4,
+      "text": "Some performers learn a new skill by following the cognitive theory of learning. Analyse how following this approach may affect their learning."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6
+    ],
+    "img": "02-JUN19-06.png",
+    "size": [
+     774,
+     2551
+    ],
+    "ms_page": 6,
+    "ms_img": "02-JUN19-06-ms.png",
+    "ms_size": [
+     703,
+     2757
+    ]
+   },
+   {
+    "id": "02-JUN19-07",
+    "q": 7,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "Define the term ‘stress’. \b�������������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "a(ii)",
+      "marks": 3,
+      "text": "Identify three methods that could be used to manage stress."
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Forming is the first stage of group development. In this stage a sports team depends on the leader for direction and the team members start to get to know one another. Using the example of a sports team, describe the next two stages of development that the group would go through."
+     },
+     {
+      "part": "c",
+      "marks": 6,
+      "text": "Fig. 1 illustrates Vealey’s model of sports confidence. Sporting context Trait sports Competitive confidence orientation State sports confidence Behavioural response Subjective perceptions of outcomes Fig. 1 Explain Vealey’s model of sports confidence. \b���������������������������������������������������������������������������������������������������������������������������������������������������"
+     },
+     {
+      "part": "d",
+      "marks": 6,
+      "text": "Performers use attributions to explain reasons for success and failure in sport. Discuss the impact of an individual’s attributions following a failure in sport. \b��������������������������������������������������������������������������������������������������������������������������������������������������� Section C"
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "02-JUN19-07.png",
+    "size": [
+     774,
+     2950
+    ],
+    "ms_page": 11,
+    "ms_img": "02-JUN19-07-ms.png",
+    "ms_size": [
+     703,
+     2468
+    ]
+   },
+   {
+    "id": "02-JUN19-08",
+    "q": 8,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Explain the different styles of leadership that a sports coach may use. Using practical examples, evaluate the different types of feedback that a coach or leader might use to help improve the performance of sports performers.\b \b���������������������������������������������������������������������������������������������������������������������������������������������������������� \b���������������������������������������������������������������������������������������������������������������������������������������������������������� ADDITIONAL ANSWER SPACE If additional space is required, you should use the following lined page(s). The question number(s) must be clearly shown in the margin(s). \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� Oxford Cambridge and RSA Copyright Information OCR is committed to seeking permission to reproduce all third-party content that it uses in its assessment materials. OCR has attempted to identify and contact all copyright holders whose work is used in this paper. To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced in the OCR Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download from our public website (www.ocr.org.uk) after the live examination series. If OCR has unwittingly failed to correctly acknowledge or clear any third-party content in this assessment material, OCR will be happy to correct its mistake at the earliest possible opportunity. For queries or further information please contact The OCR Copyright Team, The Triangle Building, Shaftesbury Road, Cambridge CB2 8EA. OCR is part of the Cambridge Assessment Group; Cambridge Assessment is the brand name of University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department of the University of Cambridge."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12
+    ],
+    "img": "02-JUN19-08.png",
+    "size": [
+     774,
+     3120
+    ],
+    "ms_page": 15,
+    "ms_img": "02-JUN19-08-ms.png",
+    "ms_size": [
+     703,
+     2464
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "02",
   "series": "NOV21",
   "label": "November 2021",
   "qp": "OCR-H555-02-QP-NOV21.pdf",
@@ -4665,6 +6104,303 @@
     "ms_size": [
      704,
      2169
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "JUN18",
+  "label": "June 2018",
+  "qp": "OCR-H555-03-QP-JUN18.pdf",
+  "ms": "OCR-H555-03-MS-JUN18.pdf",
+  "er": null,
+  "total": 60,
+  "items": [
+   {
+    "id": "03-JUN18-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify two ways the ‘Old Boys’ (former pupils) from 19th century public schools helped spread sport around the world."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "03-JUN18-01.png",
+    "size": [
+     774,
+     214
+    ],
+    "ms_page": 6,
+    "ms_img": "03-JUN18-01-ms.png",
+    "ms_size": [
+     1023,
+     201
+    ]
+   },
+   {
+    "id": "03-JUN18-02",
+    "q": 2,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Describe how universities contribute to elite sporting success in the UK."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "03-JUN18-02.png",
+    "size": [
+     774,
+     194
+    ],
+    "ms_page": 6,
+    "ms_img": "03-JUN18-02-ms.png",
+    "ms_size": [
+     1023,
+     341
+    ]
+   },
+   {
+    "id": "03-JUN18-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Using an example for each, describe two different ways in which modern technology can increase participation in sport."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "03-JUN18-03.png",
+    "size": [
+     774,
+     213
+    ],
+    "ms_page": 7,
+    "ms_img": "03-JUN18-03-ms.png",
+    "ms_size": [
+     1023,
+     336
+    ]
+   },
+   {
+    "id": "03-JUN18-04",
+    "q": 4,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Give two reasons why crowds of spectators are sometimes violent at sports events."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "03-JUN18-04.png",
+    "size": [
+     774,
+     194
+    ],
+    "ms_page": 7,
+    "ms_img": "03-JUN18-04-ms.png",
+    "ms_size": [
+     1023,
+     331
+    ]
+   },
+   {
+    "id": "03-JUN18-05",
+    "q": 5,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain two ways that the availability of time affected participation in pre-industrial sport. Section B Answer all the questions."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "03-JUN18-05.png",
+    "size": [
+     774,
+     301
+    ],
+    "ms_page": 8,
+    "ms_img": "03-JUN18-05-ms.png",
+    "ms_size": [
+     1023,
+     268
+    ]
+   },
+   {
+    "id": "03-JUN18-06",
+    "q": 6,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Describe three features of globalised sport and provide a sporting example for each feature."
+     },
+     {
+      "part": "b",
+      "marks": 5,
+      "text": "Explain, using examples, how the Olympics has sometimes been exploited for political purposes."
+     },
+     {
+      "part": "c",
+      "marks": 5,
+      "text": "Compare the characteristics of pre-industrial sports and pastimes with sport played in nineteenth century public schools."
+     },
+     {
+      "part": "d",
+      "marks": 4,
+      "text": "Describe how education affects participation in sport in the 21st century."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "img": "03-JUN18-06.png",
+    "size": [
+     774,
+     2418
+    ],
+    "ms_page": 9,
+    "ms_img": "03-JUN18-06-ms.png",
+    "ms_size": [
+     1023,
+     1937
+    ]
+   },
+   {
+    "id": "03-JUN18-07",
+    "q": 7,
+    "marks": 20,
+    "essay": false,
+    "stem": "Figure 7.1 shows the changing cost of satellite television contracts for Premier League football since 1992. Season Broadcaster Games shown Cost to Cost per game per year broadcaster(s) per year 1992/93 Sky 60 £38m £0.6m 2001/02 Sky 106 £367m £3.4m 2010/11 Sky & Setanta/ESPN 138 £594m £4.3m 2013/14 Sky & BT Sport 154 £1,006m £6.5m 2016/17 Sky & BT Sport 168 £1,712m £10.2m Source: https://www.theguardian.com/football/2015/feb/10/premier-league-tv-rights-sky-bt",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Using Figure 7.1 analyse how the changing cost of satellite television contracts might affect both the sport of football and its spectators."
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Explain why gambling is becoming such a problem in modern sport."
+     },
+     {
+      "part": "c",
+      "marks": 5,
+      "text": "Discuss whether modern technology has made sport fairer."
+     },
+     {
+      "part": "d",
+      "marks": 5,
+      "text": "In 2020, sport climbing is to be added to the Olympics. Outline what should be included in a development programme to find and develop potential elite performers in a relatively new activity such as sport climbing. Section C"
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "03-JUN18-07.png",
+    "size": [
+     774,
+     2796
+    ],
+    "ms_page": 12,
+    "ms_img": "03-JUN18-07-ms.png",
+    "ms_size": [
+     1023,
+     1550
+    ]
+   },
+   {
+    "id": "03-JUN18-08",
+    "q": 8,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Assess how the changing status of women and the effects of commercialisation have altered women’s participation and performance in sport between the twentieth century and today. Give practical examples to support your answer. ADDITIONAL ANSWER SPACE If additional space is required, you should use the following lined page(s). The question number(s) must be clearly shown in the margin(s). \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� \b����������������������������������������������������������������������������������������������������������������������������������������������������������������� Oxford Cambridge and RSA Copyright Information OCR is committed to seeking permission to reproduce all third-party content that it uses in its assessment materials. OCR has attempted to identify and contact all copyright holders whose work is used in this paper. To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced in the OCR Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download from our public website (www.ocr.org.uk) after the live examination series. If OCR has unwittingly failed to correctly acknowledge or clear any third-party content in this assessment material, OCR will be happy to correct its mistake at the earliest possible opportunity. For queries or further information please contact the Copyright Team, First Floor, 9 Hills Road, Cambridge CB2 1GE. OCR is part of the Cambridge Assessment Group; Cambridge Assessment is the brand name of University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department of the University of Cambridge."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12
+    ],
+    "img": "03-JUN18-08.png",
+    "size": [
+     774,
+     2119
+    ],
+    "ms_page": 15,
+    "ms_img": "03-JUN18-08-ms.png",
+    "ms_size": [
+     1023,
+     2553
     ]
    }
   ]
