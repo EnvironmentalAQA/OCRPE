@@ -32,7 +32,15 @@ def load_bank():
         ms += getattr(mod, "MCQS", [])
         eqs += getattr(mod, "EQUATIONS", [])
         for n in getattr(mod, "NOTES", []):
-            notes[n.topic] = n
+            if n.topic in notes:                      # later files (notes_x_*) extend a topic's notes
+                old = notes[n.topic]
+                old.sections += n.sections
+                old.keys += n.keys
+                old.mistakes += n.mistakes
+                if hasattr(old, "examples"):
+                    old.examples += n.examples
+            else:
+                notes[n.topic] = n
     balance_keys(ms)
     return qs, ms, notes, eqs
 
