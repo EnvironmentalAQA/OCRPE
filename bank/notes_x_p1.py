@@ -51,10 +51,10 @@ NOTES = [
         ("Control and responses", [
             "Conduction: <b>SA node</b> (pacemaker) → atrial systole → <b>AV node</b> delays the impulse → <b>bundle of His</b> → <b>Purkinje fibres</b> → ventricular systole. The heart is <b>myogenic</b>.",
             "<b>Cardiac output (Q) = stroke volume × heart rate</b>. At rest Q ≈ 5 l/min; maximal exercise 20–40 l/min. Starling's law: increased <b>venous return</b> stretches the ventricle, giving a stronger contraction and higher stroke volume.",
-            "Cardiac control centre (medulla oblongata) receives information from <b>chemoreceptors</b> (CO_2, pH), <b>baroreceptors</b> (blood pressure) and <b>proprioceptors</b> (movement); it increases heart rate via the sympathetic nervous system (and adrenaline) and decreases it via the parasympathetic (vagus) nerve.",
+            "Cardiac control centre (medulla oblongata) receives information from <b>chemoreceptors</b> (CO₂, pH), <b>baroreceptors</b> (blood pressure) and <b>proprioceptors</b> (movement); it increases heart rate via the sympathetic nervous system (and adrenaline) and decreases it via the parasympathetic (vagus) nerve.",
             "<b>Venous return mechanisms</b>: skeletal muscle pump, respiratory pump, pocket valves, smooth muscle in veins, gravity.",
             "<b>Vascular shunt</b>: during exercise, vasomotor centre sends sympathetic impulses; arterioles to working muscles <b>vasodilate</b> and pre-capillary sphincters dilate; arterioles to organs <b>vasoconstrict</b>.",
-            "Oxygen transport: 97% as oxyhaemoglobin; <b>Bohr shift</b> – increased temperature, CO_2 and acidity during exercise shift the oxyhaemoglobin dissociation curve to the right, so more oxygen dissociates at muscles. a-VO_2 difference increases.",
+            "Oxygen transport: 97% as oxyhaemoglobin; <b>Bohr shift</b> – increased temperature, CO₂ and acidity during exercise shift the oxyhaemoglobin dissociation curve to the right, so more oxygen dissociates at muscles. a-VO₂ difference increases.",
         ]),
         (W, [
             "Name all three receptors and the nervous route to the heart; examiners reward 'sympathetic nervous system → SA node → increased heart rate'.",
@@ -70,8 +70,8 @@ NOTES = [
             "Inspiration at rest: diaphragm and external intercostals contract; during exercise also <b>sternocleidomastoid, scalenes and pectoralis minor</b> – thoracic cavity volume increases further, pressure drops more.",
             "Expiration at rest is passive; during exercise <b>internal intercostals</b> and <b>abdominals</b> contract to force air out faster.",
             "Lung volumes: tidal volume (~500 ml, increases in exercise), inspiratory reserve volume (decreases), expiratory reserve volume (slightly decreases), residual volume (unchanged), minute ventilation = tidal volume × frequency.",
-            "Gas exchange by <b>diffusion</b> down a gradient of <b>partial pressure</b>: at the alveoli pO_2 is higher than in capillaries; at muscles pO_2 is lower in the tissue. Exercise steepens the gradient at the muscle.",
-            "Control: respiratory control centre in the medulla; chemoreceptors detect rising CO_2/falling pH; proprioceptors, thermoreceptors and baroreceptors; Hering–Breuer reflex via stretch receptors.",
+            "Gas exchange by <b>diffusion</b> down a gradient of <b>partial pressure</b>: at the alveoli pO₂ is higher than in capillaries; at muscles pO₂ is lower in the tissue. Exercise steepens the gradient at the muscle.",
+            "Control: respiratory control centre in the medulla; chemoreceptors detect rising CO₂/falling pH; proprioceptors, thermoreceptors and baroreceptors; Hering–Breuer reflex via stretch receptors.",
             "Smoking damages cilia, causes bronchitis, and carbon monoxide binds to haemoglobin, reducing oxygen transport.",
         ]),
         (W, [
@@ -85,11 +85,11 @@ NOTES = [
     Note("energy-systems", [
         ("The three systems", [
             "<b>ATP-PC</b>: PC → P + C + energy (creatine kinase) to resynthesise ATP; anaerobic, in sarcoplasm; very fast, very high intensity, ~8–10 s; no fatiguing by-products; 1 ATP per PC.",
-            "<b>Glycolytic (anaerobic)</b>: glucose → pyruvate (phosphofructokinase) → lactic acid (lactate dehydrogenase); 2 ATP per glucose; high intensity, up to ~3 min; lactate and H^+ cause fatigue.",
-            "<b>Aerobic</b>: glycolysis → Krebs cycle (mitochondrial matrix) → electron transport chain (cristae); 36–38 ATP per glucose; fats via beta-oxidation; low intensity, long duration; by-products CO_2 and water.",
+            "<b>Glycolytic (anaerobic)</b>: glucose → pyruvate (phosphofructokinase) → lactic acid (lactate dehydrogenase); 2 ATP per glucose; high intensity, up to ~3 min; lactate and H⁺ cause fatigue.",
+            "<b>Aerobic</b>: glycolysis → Krebs cycle (mitochondrial matrix) → electron transport chain (cristae); 36–38 ATP per glucose; fats via beta-oxidation; low intensity, long duration; by-products CO₂ and water.",
             "<b>Energy continuum</b>: all systems work together; the predominant one depends on intensity and duration. Thresholds: ATP-PC to glycolytic at about 10 s; glycolytic to aerobic at about 3 min.",
             "<b>EPOC</b>: <b>fast alactacid component</b> (first ~3 min) restores ATP and PC stores (50% in 30 s) and resaturates myoglobin; <b>slow lactacid component</b> removes lactate (to pyruvate → Krebs, glycogen via the Cori cycle, protein, sweat/urine), maintains elevated ventilation, heart rate and temperature.",
-            "<b>VO_2 max</b> and <b>lactate threshold</b> (OBLA, at 4 mmol/l) – training raises both, delaying fatigue.",
+            "<b>VO₂ max</b> and <b>lactate threshold</b> (OBLA, at 4 mmol/l) – training raises both, delaying fatigue.",
         ]),
         (W, [
             "Interplay questions: talk about <b>intensity, duration, fitness level and recovery</b> and the thresholds, rather than repeating how each system works.",
@@ -102,7 +102,7 @@ NOTES = [
 
     Note("environment", [
         ("Altitude and heat", [
-            "At altitude the <b>partial pressure of oxygen falls</b>, so the diffusion gradient into blood is lower; haemoglobin saturation falls; VO_2 max falls.",
+            "At altitude the <b>partial pressure of oxygen falls</b>, so the diffusion gradient into blood is lower; haemoglobin saturation falls; VO₂ max falls.",
             "<b>Short-term (immediate) responses</b>: increased breathing rate and heart rate, reduced stroke volume (plasma volume falls), earlier OBLA, dehydration. <b>Acclimatisation</b> (weeks): increased EPO, red blood cells and haemoglobin, then ventilation stabilises.",
             "Heat: core temperature rises, blood is redirected to the skin for cooling (cardiovascular drift: lower stroke volume, higher heart rate), sweating causes dehydration and loss of electrolytes, plasma volume falls.",
             "Strategies: pre-acclimatisation, hydration, ice vests, cooling aids, light clothing, scheduling.",
@@ -120,7 +120,7 @@ NOTES = [
             "<b>Glycogen loading</b>: deplete then high-carbohydrate diet before an endurance event. <b>Hydration</b> and electrolytes.",
             "Pharmacological aids: <b>anabolic steroids</b> (muscle mass; heart problems, aggression), <b>EPO</b> (more red cells; thicker blood, clots), <b>HGH</b>.",
             "Physiological aids: <b>blood doping</b>, <b>intermittent hypoxic training</b>, <b>cooling aids</b>.",
-            "Nutritional aids: <b>creatine</b> (more PC; weight gain, cramps), <b>sodium bicarbonate</b> (buffers H^+; gastric upset), <b>caffeine</b> (alertness, fat use; insomnia, dehydration), <b>nitrates</b> (vasodilation), protein supplements, herbal remedies.",
+            "Nutritional aids: <b>creatine</b> (more PC; weight gain, cramps), <b>sodium bicarbonate</b> (buffers H⁺; gastric upset), <b>caffeine</b> (alertness, fat use; insomnia, dehydration), <b>nitrates</b> (vasodilation), protein supplements, herbal remedies.",
         ]),
         (W, [
             "For each aid give: what it is, the <b>benefit</b> to a named performer, and the <b>risk/side effect</b>; 20-markers need both sides.",
@@ -132,7 +132,7 @@ NOTES = [
     Note("training", [
         ("Planning and methods", [
             "Data: <b>validity</b> (measures what it claims), <b>reliability</b> (consistent results), quantitative vs qualitative, objective vs subjective.",
-            "Fitness tests: multi-stage fitness test (VO_2 max), Wingate (anaerobic power), 1RM (strength), sit and reach (flexibility), vertical jump (power), Illinois agility.",
+            "Fitness tests: multi-stage fitness test (VO₂ max), Wingate (anaerobic power), 1RM (strength), sit and reach (flexibility), vertical jump (power), Illinois agility.",
             "Principles: specificity, progressive overload, reversibility, recovery (SPORR); <b>FITT</b> (frequency, intensity, time, type); avoid overtraining.",
             "Periodisation: <b>macrocycle</b> (long-term), <b>mesocycle</b> (2–8 weeks), <b>microcycle</b> (1 week); phases: preparation, competition, transition; tapering and peaking.",
             "Methods: continuous, fartlek, high-intensity interval training, circuit and weight training, plyometrics (eccentric then concentric, stretch-shortening cycle), PNF and static/dynamic stretching.",
