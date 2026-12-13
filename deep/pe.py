@@ -97,7 +97,7 @@ DEEP = [
          intro="Exam answers must link <b>intensity and duration</b> to the predominant system, and explain thresholds by <b>fuel running out</b>.",
          blocks=[
              ("fig", CONT, "All three systems work all the time; what changes is which one is predominant. (Illustrative curves.)"),
-             ("tip", "Textbooks place the glycolytic/aerobic threshold at 1–3 minutes, but laboratory research (Gastin, 2001) suggests aerobic and anaerobic contributions are equal after only about 75 s of maximal exercise. Mentioning that thresholds vary with <b>fitness, intensity and training</b> shows evaluation."),
+             ("tip", "Use the thresholds OCR expects: ATP–PC predominant to about 10 s, anaerobic glycolytic to about 1–3 minutes, then aerobic. Saying that thresholds shift with intensity, fitness and training shows evaluation."),
              ("table", ["System", "Fuel", "Site", "ATP yield", "Limiting factor"], [
                  ["ATP–PC", "Phosphocreatine", "Sarcoplasm", "1 ATP per PC", "PC stores depleted in about 10 s"],
                  ["Anaerobic glycolytic", "Glycogen/glucose", "Sarcoplasm", "2 ATP per glucose", "Lactic acid build-up lowers pH, inhibiting enzymes (e.g. PFK)"],
