@@ -156,7 +156,7 @@ QUESTIONS = [
     ]),
     Q("B3-04", "law-commercialisation", also=["values-technology"], kind="struct", title="Law, media and technology", parts=[
         P("Explain three ways in which the law is used in sport.", 6,
-          ["Player contracts / employment law", "e.g. the Bosman ruling allowed free movement at the end of contracts", "Spectator safety", "e.g. Safety of Sports Grounds Act after Hillsborough",
+          ["Player contracts / employment law", "e.g. the Bosman ruling allowed free movement at the end of contracts", "Spectator safety", "e.g. Football Spectators Act 1989 and all-seater stadiums after Hillsborough",
            "Negligence / assault cases", "e.g. officials or players sued for injury"], d=3),
         P("Describe the positive and negative effects of the media on performers.", 6,
           ["Positive: increased income and sponsorship", "Role-model status and fame", "Greater exposure for minority sports",

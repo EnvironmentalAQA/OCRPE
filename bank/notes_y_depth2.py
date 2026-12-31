@@ -80,7 +80,7 @@ NOTES = [
             "Scalar: size only (distance, speed, mass). Vector: size and direction (displacement, velocity, acceleration, force, momentum). Speed = distance ÷ time; velocity = displacement ÷ time; acceleration = change in velocity ÷ time; momentum = mass × velocity.",
             "Vertical forces: weight (mass × 9.8) and reaction. Horizontal forces: friction and air resistance. Friction is increased by spikes and studs, rough surfaces, and a larger normal reaction; air resistance by velocity, frontal cross-sectional area, shape and surface.",
             "Free-body diagrams: draw from the centre of mass (weight) and the point of contact (reaction, friction); arrow lengths show relative size; net force decides acceleration.",
-            "Impulse = force × time; equals change in momentum. A positive impulse accelerates (take-off), a negative impulse decelerates (landing, foot-strike). Graphs: the area under a force–time curve is impulse; a sprinter's graph is mostly negative at the start of a race and mostly positive when accelerating, and equal positive and negative areas at constant velocity.",
+            "Impulse = force × time; equals change in momentum. A positive impulse accelerates (take-off), a negative impulse decelerates (landing, foot-strike). Graphs: the area under a force–time curve is impulse; a sprinter's graph has a larger positive area when accelerating at the start of a race, equal positive and negative areas at constant velocity and a larger negative area when slowing down at the end.",
             "Graphs of motion: the gradient of a distance–time graph is speed; the gradient of a velocity–time graph is acceleration; the area under a velocity–time graph is distance.",
         ]),
     ], ("Use Newton's laws to explain a sprint start (3)", [
@@ -118,7 +118,7 @@ NOTES = [
         ]),
         ("In depth: fluid mechanics and spin", [
             "Drag is increased by velocity, frontal cross-sectional area, a rough surface and a non-streamlined shape. Cyclists, swimmers and skiers reduce drag with body position, clothing and equipment.",
-            "Lift: an aerofoil shape (or angle of attack of a discus or javelin) makes air travel faster over the top, creating lower pressure above (Bernoulli principle) and an upward force that lengthens flight. Racing cars and speed skaters use an inverted aerofoil to push down for grip.",
+            "Lift: an aerofoil shape (or angle of attack of a discus or javelin) makes air travel faster over the top, creating lower pressure above (Bernoulli principle) and an upward force that lengthens flight. Racing cars and speed skiers use an inverted aerofoil to push down for grip.",
             "Magnus effect: spin creates a pressure difference across the ball. Topspin: high pressure on top, ball dips (tennis). Backspin: low pressure on top, ball floats further (golf drive). Sidespin: hooks or slices (football free kick).",
             "Spin is created by an eccentric force applied off-centre to the ball.",
         ]),

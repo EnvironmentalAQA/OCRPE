@@ -17,7 +17,7 @@ QUESTIONS = [
     S("A1-05", "respiratory", "Define tidal volume and describe what happens to it during exercise.", ["Volume of air breathed in or out per breath", "Increases during exercise"], title="Tidal volume"),
     S("A1-06", "energy-systems", "State the fuel and the ATP yield of the ATP-PC system.", ["Phosphocreatine", "1 ATP per molecule of PC"], title="ATP-PC system"),
     S("A1-07", "energy-systems", "Identify two functions of the slow component of EPOC.",
-      ["Any two: removal of lactic acid", "Maintain elevated heart rate/breathing / replenish glycogen / increase body temperature"], d=2, title="EPOC"),
+      ["Any two: removal of lactic acid", "Maintain elevated heart rate/breathing / replenish glycogen / supply oxygen while body temperature is still raised"], d=2, title="EPOC"),
     S("A1-08", "environment", "Explain why aerobic performance falls at altitude.",
       ["Lower partial pressure of oxygen in the air", "Reduced diffusion gradient so less oxygen reaches the blood/muscles (lower VO2 max)"], d=2, title="Altitude"),
     S("A1-09", "diet-ergogenic", "Give one benefit and one risk of creatine supplementation.", ["Benefit: increases PC stores so the ATP-PC system lasts longer / more recovery", "Risk: weight gain / dehydration / muscle cramps / kidney damage"], title="Creatine"),

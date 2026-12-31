@@ -43,7 +43,7 @@ NOTES = [
         ("In depth: proprioceptors and PNF", [
             "Muscle spindles detect how far and how fast a muscle is stretched and trigger the stretch reflex (muscle contracts to prevent overstretching).",
             "Golgi tendon organs detect tension; during an isometric contraction they cause autogenic inhibition – the muscle relaxes, allowing a greater stretch.",
-            "PNF (contract–relax–contract): passive stretch, isometric contraction for about 10 s, then a further stretch. This overrides the stretch reflex and develops flexibility.",
+            "PNF (contract–relax): passive stretch, isometric contraction for about 10 s, then a further stretch. This overrides the stretch reflex and develops flexibility.",
             "Training effects: endurance training increases mitochondria, myoglobin and capillaries in type I and IIa fibres; strength/power training causes hypertrophy of type IIx and IIa fibres.",
         ]),
     ], ("Explain how the nervous system controls the force of a muscle contraction (4)", [
@@ -106,7 +106,7 @@ NOTES = [
         ("In depth: oxygen consumption and recovery", [
             "Oxygen deficit: at the start of exercise oxygen supply lags demand, so energy comes anaerobically.",
             "EPOC (excess post-exercise oxygen consumption) – fast component (alactacid): restores ATP and PC stores (about 50% in 30 s, full in 3 min) and resaturates myoglobin with oxygen.",
-            "Slow component (lactacid): removes lactic acid (converted to pyruvate and oxidised, or to glycogen/glucose via the Cori cycle in the liver), maintains raised heart and breathing rates, and raises body temperature back down.",
+            "Slow component (lactacid): removes lactic acid (converted to pyruvate and oxidised, or to glycogen/glucose via the Cori cycle in the liver), maintains raised heart and breathing rates, and returns body temperature to normal.",
             "Implications for training: work–relief ratios (1:3 for ATP-PC, 1:2 for glycolytic), active recovery to speed lactate removal, cool-downs, ice baths, and nutrition (carbohydrate within 30 min).",
             "VO2 max is the maximum volume of oxygen taken in and used per minute; it is increased by aerobic training and depends on genetics, age, sex and body composition.",
         ]),

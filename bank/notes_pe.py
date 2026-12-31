@@ -31,7 +31,7 @@ NOTES = [
       [("Minute ventilation", "Tidal volume × breathing frequency")], ["Saying residual volume changes with exercise."]),
     N("energy-systems", [("Three systems", ["ATP-PC: PC, 1 ATP per PC, sarcoplasm, about 10 s. Glycolytic: glycogen, 2 ATP, lactic acid, up to about 3 min. Aerobic: glycogen/fats, 38 ATP, mitochondria (Krebs cycle, ETC).",
                                             "Energy continuum: systems work together; the predominant one depends on intensity and duration."]),
-                         ("Recovery", ["Oxygen deficit, EPOC: fast (alactacid) restores PC and myoglobin; slow (lactacid) removes lactate, raises temperature and ventilation.",
+                         ("Recovery", ["Oxygen deficit, EPOC: fast (alactacid) restores PC and myoglobin; slow (lactacid) removes lactate and supplies the extra oxygen needed while temperature, heart rate and ventilation are still raised.",
                                        "OBLA and lactate threshold; VO2 max and factors affecting it; training implications (work:relief ratios)."])],
       [("OBLA", "Onset of blood lactate accumulation (about 4 mmol/l)")], ["Saying one system 'switches off' when another starts."]),
     N("environment", [("Altitude and heat", ["Altitude: lower pO2, less diffusion, lower VO2 max; acclimatisation increases EPO and red cells.",
