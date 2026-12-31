@@ -230,6 +230,8 @@ def parse_ms(path):
             last = q
             above = [y for y in hl if y < l["y"] - 1]
             top = above[-1] if above else l["y"] - 8
+            if labels and labels[-1][0] == pn and top - labels[-1][1] < 4:     # the rule between these two rows was not found
+                top = l["y"] - 4
             labels.append((pn, top, q, 0))
     n = len(doc)
     doc.close()
@@ -515,12 +517,12 @@ def main():
                     if crops or pdfdata:
                         st = (mine[0][0], mine[0][1] + 6)
                         sp = (later[0][0], later[0][1] + 6) if later else None
-                        mregs = regions(msdoc, st, sp, top_default=40, skip_blank=False)
+                        mregs = regions(msdoc, st, sp, top_default=56, skip_blank=False)
                         if not later:   # last question: stop at the end of the table on its last page
                             mregs = mregs[:4]
                         if crops:
                             item["ms_img"] = f"{item['id']}-ms.png"
-                            item["ms_size"] = render(msdoc, mregs, os.path.join(IMG, item["ms_img"]), x0=30, x1=msdoc[0].rect.width - 25, zoom=1.3)
+                            item["ms_size"] = render(msdoc, mregs, os.path.join(IMG, item["ms_img"]), x0=30, x1=max(msdoc[g[0]].rect.width for g in mregs or [(0,)]) - 25, zoom=1.3)
                         if pdfdata and qn != essay_q:
                             pms = print_regions_ms(msdoc, mregs, qn)
             if pq:
