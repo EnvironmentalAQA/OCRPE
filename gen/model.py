@@ -50,14 +50,12 @@ def lv(marks, kind="discuss"):
     """Level descriptors for an extended answer: 4 levels when the marks divide by 4 (8, 12, 16, 20), otherwise 3 (6, 10), 2 for 4.  Returns
     "Level n (a–b): ..." lines, highest first, ending with the 0-mark line."""
     n = 4 if marks >= 8 and marks % 4 == 0 else 3 if marks >= 6 else 2
-    size = marks // n
+    top = [6, 11, 16, 20] if marks == 20 else [marks - marks // n * (n - 1 - i) for i in range(n)]  # 20: OCR's H555 bands
     out = []
     for i in range(n):
-        lo, hi = marks - size * (i + 1) + 1, marks - size * i
-        if i == n - 1:
-            lo = 1
+        lo, hi = ([0, *top])[n - 1 - i] + 1, top[n - 1 - i]
         txt = _LV_TEXT[kind][{4: [0, 1, 2, 3], 3: [0, 2, 3], 2: [0, 3]}[n][i]]
-        out.append(f"Level {n - i} ({max(1, lo)}–{hi}): {txt}")
+        out.append(f"Level {n - i} ({lo}–{hi}): {txt}")
     out.append("Note: 0 marks – no relevant content.")
     return out
 
