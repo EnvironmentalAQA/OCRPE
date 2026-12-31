@@ -145,7 +145,7 @@ NOTES = [
             "Tuckman's stages: forming, storming, norming, performing (and adjourning).",
             "Carron's antecedents of cohesion: environmental (size, contract), personal (similar background and goals), leadership (style and behaviour), team (shared success and experience).",
             "Task cohesion (working together for the goal) is more important to success than social cohesion (liking each other), especially in interactive sports.",
-            "Steiner's model: actual productivity = potential productivity − losses due to faulty processes. Faulty processes: coordination losses (poor timing and teamwork) and motivation losses (the Ringelmann effect – individual effort falls as group size rises; social loafing – reduced effort when individual contribution is hidden).",
+            "Steiner's model: actual productivity = potential productivity − losses due to faulty processes. Faulty processes: coordination losses (poor timing and teamwork – the Ringelmann effect: average individual performance falls as group size rises) and motivation losses (social loafing – reduced effort when individual contribution is hidden).",
             "Reduce social loafing: highlight individual performance with stats, give specific roles, rewards, team-building, peer pressure, keep groups small.",
         ]),
         ("In depth: leadership", [
@@ -164,7 +164,7 @@ NOTES = [
     D("goals-attribution", [
         ("In depth: goal setting and self-efficacy", [
             "Outcome goals (winning) can increase anxiety if not achieved; performance goals (beating a personal best) and process goals (improving technique) are within the performer's control and reduce anxiety.",
-            "SMARTER: specific, measurable, achievable, realistic, time-bound, evaluated, recorded – goals should be challenging but realistic and reviewed regularly.",
+            "SMARTER: specific, measurable, achievable, realistic, time-bound, evaluate, re-do – goals should be challenging but realistic and reviewed regularly.",
             "Self-efficacy (Bandura): self-confidence in a specific situation. Raised by performance accomplishments (past success – the strongest), vicarious experiences (seeing others of similar ability succeed), verbal persuasion (encouragement) and emotional arousal control.",
             "Vealey's model: trait sports confidence + competitive orientation → state sports confidence → performance → subjective outcomes (satisfaction, success) that feed back.",
             "Learned helplessness: a belief that failure is inevitable; can be global or specific.",

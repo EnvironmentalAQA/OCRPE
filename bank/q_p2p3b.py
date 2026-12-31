@@ -21,7 +21,7 @@ QUESTIONS = [
     S("A2-25", "practice-guidance", "Give one advantage and one disadvantage of manual guidance.",
       ["Advantage: builds confidence / reduces danger / gives the feel (kinaesthesis)", "Disadvantage: can become over-reliant / feel is not the same as the real movement / contact issues"], title="Manual guidance"),
     S("A2-26", "practice-guidance", "Explain when whole practice should be used.",
-      ["For skills that are low in organisation / highly continuous / fast / ballistic", "Where the subroutines cannot easily be separated (e.g. cartwheel)"], d=2, title="Whole practice"),
+      ["For skills that are high in organisation / highly continuous / fast / ballistic", "Where the subroutines cannot easily be separated (e.g. cartwheel)"], d=2, title="Whole practice"),
     S("A2-27", "practice-guidance", "Distinguish between knowledge of results and knowledge of performance.",
       ["Knowledge of results: feedback about the outcome", "Knowledge of performance: feedback about the quality/technique of the movement"], title="Feedback"),
     S("A2-28", "learning-theories", "Describe operant conditioning.",
